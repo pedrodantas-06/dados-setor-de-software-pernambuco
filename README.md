@@ -1,0 +1,1 @@
+# dados-setor-de-software-pernambuco
